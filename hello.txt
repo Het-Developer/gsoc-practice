@@ -1,1 +1,2 @@
 Hello Gsoc
+Preparing for gsoc 2027
