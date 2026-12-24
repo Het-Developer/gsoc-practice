@@ -1,2 +1,3 @@
 Hello Gsoc
 Preparing for gsoc 2027
+learn git for open source
