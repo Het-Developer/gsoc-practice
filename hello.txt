@@ -2,3 +2,4 @@ Hello Gsoc
 Preparing for gsoc 2027
 learn git for open source
 This line was added from GitHub.
+Learning Git - Day 2
